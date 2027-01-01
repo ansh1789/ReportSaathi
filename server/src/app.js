@@ -8,6 +8,9 @@ import comparisonRoutes from "./routes/comparisonRoutes.js";
 
 const app = express();
 
+// Required behind Render / reverse proxies so express-rate-limit uses real client IP
+app.set("trust proxy", 1);
+
 app.use(
   cors({
     origin: env.clientOrigin,

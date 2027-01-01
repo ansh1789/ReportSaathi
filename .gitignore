@@ -24,12 +24,10 @@ client/dist/
 build/
 coverage/
 
-# Ephemeral uploaded reports & generated local data
+# Ephemeral uploaded reports
 server/uploads-tmp/
 server/uploads-tmp/*
 !server/uploads-tmp/.gitkeep
-sample-data/generated/
-sample-data/generated/*
 
 # Logs
 *.log
