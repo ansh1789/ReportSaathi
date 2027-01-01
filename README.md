@@ -8,6 +8,17 @@
 
 **ReportSaathi** is a final-year engineering academic project and full-stack portfolio demonstration built as three decoupled services (**React + Vite**, **Node.js + Express + MongoDB Atlas**, and **Python + FastAPI**). It helps a demo user upload synthetic laboratory reports, extract structured measurements, evaluate them deterministically against each report's **printed** reference ranges, understand the results in **simple English or Hindi (Devanagari)** via Google Gemini, manually correct OCR mistakes, and compare results across dates.
 
+## Screenshots
+
+| Landing Page & Live Service Health | Patient Dashboard |
+| :---: | :---: |
+| ![Landing Page](docs/screenshots/landing.png) | ![Patient Dashboard](docs/screenshots/dashboard.png) |
+| **Privacy-Safe Synthetic Report Analyzer** | **Report Details & Hindi AI Explanation** |
+| ![Analyze Report](docs/screenshots/analyze-report.png) | ![Report Details and Hindi Explanation](docs/screenshots/report-details-hi.png) |
+
+**Side-by-Side Comparison & Shaded Reference-Range Trend Chart**
+![Compare Reports and Trends](docs/screenshots/compare-trends.png)
+
 ## 2. Problem Statement
 
 Patients frequently receive laboratory reports filled with medical abbreviations, decimal numbers, units, and reference ranges that are difficult to read and track over time. Existing generic chat tools risk hallucinating reference ranges, misclassifying boundary values, or giving unsafe diagnostic advice.
@@ -251,24 +262,7 @@ npm --prefix server run seed:demo
 - No plaintext password is stored in frontend code.
 - The seeded demo user (`Ansh Goel (Synthetic Demo)`) comes pre-loaded with 2 synthetic CBC reports (`Oct 2025`, `Jan 2026`) and 2 synthetic Blood Glucose reports (`Nov 2025`, `Feb 2026`) ready for review, EN/HI AI explanations, manual editing, comparison, and trend charts.
 
-## 16. Screenshots
-
-### Landing Page & Live Service Health
-![Landing Page](docs/screenshots/landing.png)
-
-### Patient Dashboard
-![Patient Dashboard](docs/screenshots/dashboard.png)
-
-### Privacy-Safe Synthetic Report Analyzer
-![Analyze Report](docs/screenshots/analyze-report.png)
-
-### Report Details & Hindi AI Explanation
-![Report Details and Hindi Explanation](docs/screenshots/report-details-hi.png)
-
-### Side-by-Side Comparison & Shaded Reference-Range Trend Chart
-![Compare Reports and Trends](docs/screenshots/compare-trends.png)
-
-## 17. Testing Instructions
+## 16. Testing Instructions
 
 ```powershell
 # Server unit tests (normalizer, rangeEvaluator, geminiService, comparator)
@@ -285,11 +279,11 @@ npm --prefix client run build
 - Live Gemini API (`gemini-3.5-flash-lite`): structured EN & HI (Devanagari) explanations, MongoDB caching, and staleness tracking after edits verified.
 - Security & edge cases: `401` on missing/bad JWT, `403` on cross-user read/delete/compare, `400` on unsupported/fake signature files, `413` on >10 MB uploads, `0` secrets in `client/src` & `client/dist`, `0` leftover temp files in `server/uploads-tmp/`.
 
-## 18. Academic Disclaimer
+## 17. Academic Disclaimer
 
 > ReportSaathi is an educational demonstration project developed solely for academic final-year evaluation and software engineering portfolio purposes. It does not connect to hospitals, laboratories, or real patient databases. All included accounts and sample reports are fictional and synthetic. It does **not** provide clinical accuracy, medical diagnosis, prescriptions, or treatment recommendations. Always consult a qualified healthcare professional for interpretation of real medical laboratory reports.
 
-## 19. Known Limitations & Future Improvements
+## 18. Known Limitations & Future Improvements
 
 **Honest Current Limitations:**
 - **OCR symbol quirks:** Tesseract may misread superscript units (e.g., `x10^3/uL` → `x1043/uL`). ReportSaathi intentionally avoids silently guessing unit corrections and relies on manual review + strict unit mismatch warnings.
