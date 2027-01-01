@@ -1,5 +1,10 @@
 # ReportSaathi — AI-Powered Medical Lab Report Explainer
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-0d9488?style=for-the-badge)](https://report-saathi-teal.vercel.app/)
+[![GitHub Repo](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/ansh1789/ReportSaathi)
+
+> **Live Demo:** [https://report-saathi-teal.vercel.app/](https://report-saathi-teal.vercel.app/) *(Click **Try Fictional Demo Account**. Free-tier Render backends may take ~30–50 seconds to wake up on the first request. Custom file uploads are disabled publicly to prevent accidental upload of real patient records — use the 6 built-in synthetic sample reports instead.)*
+
 > **Educational Demonstration Disclaimer:** ReportSaathi is an educational demonstration project. It does not provide medical diagnosis or treatment advice. Consult a qualified healthcare professional for interpretation of medical reports. All demo accounts and sample laboratory reports in this repository are fictional and synthetic.
 
 ---
