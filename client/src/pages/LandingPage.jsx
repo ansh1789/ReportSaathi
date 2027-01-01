@@ -10,7 +10,6 @@ import {
   Languages,
   Loader2,
   ShieldCheck,
-  Sparkles,
 } from "lucide-react";
 import DemoBanner from "../components/layout/DemoBanner.jsx";
 import Footer from "../components/layout/Footer.jsx";
@@ -24,7 +23,6 @@ const COPY = {
     login: "Login",
     register: "Register",
     openDashboard: "Open Dashboard",
-    badge: "Final-Year Academic Demonstration",
     titleBefore: "Understand synthetic lab reports in ",
     titleHighlight: "simple English & Hindi",
     subtitle:
@@ -77,7 +75,6 @@ const COPY = {
     login: "लॉगिन",
     register: "रजिस्टर",
     openDashboard: "डैशबोर्ड खोलें",
-    badge: "फाइनल-ईयर शैक्षणिक डेमो प्रोजेक्ट",
     titleBefore: "सिंथेटिक लैब रिपोर्ट को समझें ",
     titleHighlight: "सरल हिंदी और अंग्रेजी में",
     subtitle:
@@ -193,12 +190,6 @@ export default function LandingPage() {
       <main className="flex-1">
         <section className="max-w-7xl mx-auto px-4 sm:px-6 py-14 sm:py-20 grid lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7">
-            <span
-              className={`inline-flex items-center gap-1.5 rounded-full bg-teal-50 border border-teal-200 px-3 py-1 text-xs font-semibold text-teal-800 mb-4 ${hiClass}`}
-            >
-              <Sparkles className="h-3.5 w-3.5" />
-              {t.badge}
-            </span>
             <h1
               className={`text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 leading-tight ${hiClass}`}
             >
