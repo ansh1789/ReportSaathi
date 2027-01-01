@@ -1,0 +1,26 @@
+{
+  "slug": "glucose_2026_02_18",
+  "category": "glucose",
+  "detectedDate": "2026-02-18",
+  "labName": "Metro Synthetic Pathology Lab",
+  "items": [
+    {
+      "rawTestName": "Fasting Blood Glucose",
+      "valueRaw": "94",
+      "unitRaw": "mg/dL",
+      "referenceRangeRaw": "70 - 99"
+    },
+    {
+      "rawTestName": "Post Prandial Glucose",
+      "valueRaw": "132",
+      "unitRaw": "mg/dL",
+      "referenceRangeRaw": "70 - 140"
+    },
+    {
+      "rawTestName": "HbA1c",
+      "valueRaw": "5.5",
+      "unitRaw": "%",
+      "referenceRangeRaw": "< 5.7"
+    }
+  ]
+}

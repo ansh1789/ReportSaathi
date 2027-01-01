@@ -1,0 +1,44 @@
+{
+  "slug": "cbc_2026_01_20",
+  "category": "cbc",
+  "detectedDate": "2026-01-20",
+  "labName": "Sunrise Synthetic Diagnostics Lab",
+  "items": [
+    {
+      "rawTestName": "Hemoglobin",
+      "valueRaw": "13.4",
+      "unitRaw": "g/dL",
+      "referenceRangeRaw": "13.0 - 17.0"
+    },
+    {
+      "rawTestName": "WBC Count",
+      "valueRaw": "7.6",
+      "unitRaw": "x10^3/uL",
+      "referenceRangeRaw": "4.0 - 11.0"
+    },
+    {
+      "rawTestName": "RBC Count",
+      "valueRaw": "4.9",
+      "unitRaw": "x10^6/uL",
+      "referenceRangeRaw": "4.5 - 5.9"
+    },
+    {
+      "rawTestName": "Platelet Count",
+      "valueRaw": "268",
+      "unitRaw": "x10^3/uL",
+      "referenceRangeRaw": "150 - 410"
+    },
+    {
+      "rawTestName": "Hematocrit",
+      "valueRaw": "41.8",
+      "unitRaw": "%",
+      "referenceRangeRaw": "40.0 - 50.0"
+    },
+    {
+      "rawTestName": "MCV",
+      "valueRaw": "88.2",
+      "unitRaw": "fL",
+      "referenceRangeRaw": "80.0 - 100.0"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Python virtual environments & bytecode
+.venv/
+venv/
+doc-service/.venv/
+doc-service/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Builds & coverage
+dist/
+client/dist/
+build/
+coverage/
+
+# Ephemeral uploaded reports & generated local data
+server/uploads-tmp/
+server/uploads-tmp/*
+!server/uploads-tmp/.gitkeep
+sample-data/generated/
+sample-data/generated/*
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
